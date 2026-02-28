@@ -28,7 +28,7 @@ const PROJECTS: Project[] = [
     label: "Validation Accuracy",
     cat: "Deep Learning · Computer Vision · Flask",
     github: "https://github.com/Goutham296/plant-diseases-identification",
-    desc: "Built a custom CNN in TensorFlow 2.x/Keras using Conv2D, BatchNorm, and Dropout layers for 38-class plant disease classification. Preprocessed <strong>87,000+ leaf images</strong> using NumPy normalisation and Keras augmentation pipelines — achieving ~96% validation accuracy and reducing overfitting by 18%. Exported the trained .h5 model and deployed via a Python <strong>Flask REST API</strong> for real-time leaf-image disease detection.",
+    desc: "Farmers lose 30–40% of crop yield annually due to undetected diseases — yet manual diagnosis is slow and inaccessible. <strong>Engineered a custom 38-class CNN</strong> in TensorFlow/Keras with Conv2D, BatchNorm, and Dropout layers, trained on <strong>87,000+ leaf images</strong> with advanced augmentation pipelines. Deployed via a <strong>Flask REST API</strong> for real-time inference, achieving ~96% validation accuracy and reducing overfitting by 18% — delivering an accessible precision agriculture tool.",
     stack: [
       "TensorFlow 2.x",
       "Keras",
@@ -55,7 +55,7 @@ const PROJECTS: Project[] = [
     label: "Identification Accuracy",
     cat: "Transfer Learning · Computer Vision · React",
     github: "https://github.com/Goutham296/seeds-identification",
-    desc: "Applied transfer learning using <strong>MobileNetV2</strong> (pretrained on ImageNet) with OpenCV preprocessing and scikit-learn cosine similarity scoring on a custom dataset of 5,000+ seed images — enabling agricultural quality control automation. Packaged the Python inference engine as a clean callable module integrated with a <strong>React mobile-friendly frontend</strong> for real-time on-device seed quality inspection.",
+    desc: "Agricultural QC relies on slow manual inspection, creating bottlenecks and costly errors in seed supply chains. <strong>Architected a transfer learning pipeline using MobileNetV2</strong> (pretrained on ImageNet) combined with OpenCV preprocessing and scikit-learn cosine similarity scoring across a custom dataset of 5,000+ seed images. Integrated the inference engine with a <strong>React mobile-friendly frontend</strong> for real-time, on-device quality inspection — achieving 93%+ identification accuracy and automating the entire QC workflow.",
     stack: [
       "MobileNetV2",
       "OpenCV",
@@ -81,7 +81,7 @@ const PROJECTS: Project[] = [
     label: "Accuracy · <0.5% False Positive Rate",
     cat: "Ensemble ML · Cybersecurity · scikit-learn",
     github: "https://github.com/Goutham296/DDOS-attacks",
-    desc: "Built a scikit-learn <strong>VotingClassifier</strong> combining Random Forest + XGBoost + SVM on the CIC-DDoS2019 dataset (50,000+ records). Full feature engineering in Pandas/NumPy with <strong>SMOTE oversampling</strong> for class imbalance handling. GridSearchCV hyperparameter tuning delivered <strong>99.1% accuracy with &lt;0.5% false-positive rate</strong>. Visualised with Matplotlib/Seaborn: ROC-AUC curves, confusion matrices.",
+    desc: "DDoS attacks are increasingly sophisticated, and rule-based detection systems produce high false-positive rates that overwhelm security teams. <strong>Designed an ensemble VotingClassifier</strong> combining Random Forest, XGBoost, and SVM on the CIC-DDoS2019 dataset (50,000+ records). Applied SMOTE oversampling for class imbalance and GridSearchCV for hyperparameter tuning. <strong>Achieved 99.1% accuracy with &lt;0.5% false-positive rate</strong> — a result that demonstrably reduces alert fatigue in security operations.",
     stack: [
       "scikit-learn",
       "XGBoost",
@@ -119,7 +119,7 @@ const PROJECTS: Project[] = [
         url: "https://github.com/Goutham296/Telangana-High-Court-Scrap",
       },
     ],
-    desc: "Engineered a multi-court automated scraping system during internship at Treffersource Technologies. Built headless <strong>Selenium + BeautifulSoup</strong> pipelines targeting MP High Court, Supreme Court of India, and Telangana High Court portals. Extracted case numbers, party names, hearing dates, and judgement statuses with <strong>headless ChromeDriver</strong>. Serialised all structured data as JSON for direct consumption by a React.js dashboard.",
+    desc: "Legal teams at Treffersource Technologies spent hours manually tracking case statuses across 3 separate court portals — a process prone to errors and delays. <strong>Engineered a headless Selenium + BeautifulSoup automation suite</strong> targeting MP High Court, Supreme Court of India, and Telangana High Court. Extracted case numbers, party names, hearing dates, and judgement statuses via headless ChromeDriver and serialised structured JSON for direct consumption by a <strong>React.js dashboard — eliminating 100% of manual case-tracking effort</strong> for the client.",
     stack: [
       "Python",
       "Selenium",
@@ -305,7 +305,6 @@ const SKILLS = [
       ["Google Sheets API", ""],
       ["OAuth2", ""],
       ["Postman", ""],
-      ["HTML / CSS", ""],
     ],
   },
   {
@@ -334,10 +333,18 @@ const SKILLS = [
     tags: [
       ["Git / GitHub", "c"],
       ["MySQL", "c"],
-      ["MuleSoft", "v"],
-      ["AnyPoint Studio", ""],
-      ["Postman", ""],
       ["Jupyter Notebook", ""],
+      ["Postman", ""],
+    ],
+  },
+  {
+    icon: "🔗",
+    title: "MuleSoft & Integration",
+    tags: [
+      ["MuleSoft", "v"],
+      ["AnyPoint Studio", "v"],
+      ["API-Led Connectivity", "v"],
+      ["Integration Flows", ""],
     ],
   },
 ];
@@ -615,6 +622,14 @@ function Navbar() {
           GitHub
         </a>
         <a
+          href="/assets/Gouthamraju_1Page_Full.pdf"
+          download="Gouthamraju_Resume.pdf"
+          className="btn-ghost-t btn-ghost-amber"
+          style={{ fontSize: 11, padding: "7px 14px", letterSpacing: 1 }}
+        >
+          ⬇ Resume
+        </a>
+        <a
           href="https://www.linkedin.com/in/goutham-raj-40080a20b"
           target="_blank"
           rel="noopener noreferrer"
@@ -753,16 +768,12 @@ function HeroSection() {
                 Hire Me
               </a>
               <a
-                href="https://github.com/Goutham296"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-ghost-t btn-ghost-accent"
+                href="/assets/Gouthamraju_1Page_Full.pdf"
+                download="Gouthamraju_Resume.pdf"
+                className="btn-ghost-t btn-ghost-amber"
               >
-                ⚡ GitHub
+                ⬇ Download Resume
               </a>
-              <button type="button" className="btn-ghost-t btn-ghost-amber">
-                ⬇ Resume
-              </button>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {[
@@ -939,6 +950,23 @@ function AboutSection() {
                 </div>
               ))}
             </div>
+            {/* GitHub Activity Widget */}
+            <div className="github-activity-widget">
+              <div className="github-activity-label">GitHub Activity</div>
+              <img
+                src="https://ghchart.rshah.org/a855f7/Goutham296"
+                alt="Goutham's GitHub Contributions"
+                className="github-activity-chart"
+              />
+              <a
+                href="https://github.com/Goutham296"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="github-activity-link"
+              >
+                → View full profile &amp; repositories
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -963,8 +991,13 @@ function SkillsSection() {
           {SKILLS.map((sk, i) => (
             <div
               key={sk.title}
-              className={`sk-card fade-up fade-up-delay-${Math.min(i, 5) as 0 | 1 | 2 | 3 | 4 | 5}`}
+              className={`sk-card ${sk.title === "MuleSoft & Integration" ? "sk-card-mulesoft" : ""} fade-up fade-up-delay-${Math.min(i, 5) as 0 | 1 | 2 | 3 | 4 | 5}`}
             >
+              {sk.title === "MuleSoft & Integration" && (
+                <div className="mulesoft-badge">
+                  ★ Niche &amp; In-Demand Skill
+                </div>
+              )}
               <div style={{ fontSize: 26, marginBottom: 12 }}>{sk.icon}</div>
               <div className="sk-card-title">{sk.title}</div>
               <div className="flex flex-wrap gap-2">
@@ -1156,12 +1189,14 @@ function ProjectModal({
       <DialogContent
         className="max-w-2xl w-full"
         style={{
-          background: "var(--t-panel2)",
-          border: "1px solid var(--t-border)",
+          background: "#0d0920",
+          border: "1px solid rgba(168, 85, 247, 0.35)",
           borderRadius: 16,
           padding: 0,
           maxHeight: "90vh",
           overflowY: "auto",
+          boxShadow:
+            "0 0 60px rgba(168, 85, 247, 0.2), 0 25px 50px rgba(0,0,0,0.8)",
         }}
       >
         <div style={{ padding: "40px 40px 32px" }}>
@@ -1597,24 +1632,12 @@ function ContactSection() {
 // ── Footer ────────────────────────────────────────────
 function Footer() {
   const year = new Date().getFullYear();
-  const hostname =
-    typeof window !== "undefined" ? window.location.hostname : "";
   return (
     <footer className="glass-footer">
       <span className="footer-logo">GR.</span>
-      <div className="flex flex-col items-center gap-1">
-        <span className="footer-copy">
-          © {year} · Dyavanapelly Gouthamraju · All Rights Reserved
-        </span>
-        <a
-          href={`https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(hostname)}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="footer-caffeine"
-        >
-          Built with ❤️ using caffeine.ai
-        </a>
-      </div>
+      <span className="footer-copy">
+        © {year} · Dyavanapelly Gouthamraju · All Rights Reserved
+      </span>
       <div className="flex gap-4">
         {[
           { label: "Email", href: "mailto:gouthamraj044@gmail.com" },

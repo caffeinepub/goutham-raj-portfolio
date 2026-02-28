@@ -1297,6 +1297,67 @@ select.form-input option { background: #0c0820; color: var(--t-text); }
 }
 .footer-link:hover { color: var(--t-accent); }
 
+/* ─── MuleSoft highlight card ─── */
+.sk-card-mulesoft {
+  border-color: rgba(236, 72, 153, 0.4) !important;
+  box-shadow: 0 0 20px rgba(236, 72, 153, 0.12);
+  background: rgba(236, 72, 153, 0.05) !important;
+}
+.sk-card-mulesoft:hover {
+  border-color: rgba(236, 72, 153, 0.65) !important;
+  box-shadow: 0 0 40px rgba(236, 72, 153, 0.2);
+}
+.mulesoft-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--t-accent2);
+  background: rgba(236, 72, 153, 0.1);
+  border: 1px solid rgba(236, 72, 153, 0.3);
+  padding: 4px 10px;
+  border-radius: 100px;
+  margin-bottom: 10px;
+}
+
+/* ─── GitHub Activity Widget ─── */
+.github-activity-widget {
+  margin-top: 24px;
+  padding: 16px 20px;
+  background: var(--t-panel);
+  border: 1px solid var(--t-border);
+  border-radius: 12px;
+  backdrop-filter: blur(14px);
+}
+.github-activity-label {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 9.5px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--t-accent);
+  margin-bottom: 10px;
+}
+.github-activity-chart {
+  width: 100%;
+  border-radius: 8px;
+  opacity: 0.85;
+  display: block;
+}
+.github-activity-link {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 10px;
+  color: var(--t-accent);
+  text-decoration: none;
+  letter-spacing: 1px;
+  display: block;
+  margin-top: 8px;
+  transition: opacity 0.2s;
+}
+.github-activity-link:hover { opacity: 0.75; }
+
 /* ─── Scrollbar ─── */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: var(--t-bg, #060a1a); }
